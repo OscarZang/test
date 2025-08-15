@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: mysql11
+spec:
+  containers:
+  - name: mysql11
+    image: mysql:8.0
+    envFrom:
+      - configMapRef:
+          name: appconfig
+
